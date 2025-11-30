@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cgfxcjh8b4pk6"
-path="res://.godot/imported/Player Idle 48x48.png-72d5ac14ca03af11223defcf1ec0e51b.ctex"
+path="res://.godot/imported/Player Idle 48x48.png-ecb117b389a7069c4e2ed44ecd43dc8d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://2D-Pixel-Art-Character-Template/2D-Pixel-Art-Character-Template/Idle/Player Idle 48x48.png"
-dest_files=["res://.godot/imported/Player Idle 48x48.png-72d5ac14ca03af11223defcf1ec0e51b.ctex"]
+source_file="res://Idle/Player Idle 48x48.png"
+dest_files=["res://.godot/imported/Player Idle 48x48.png-ecb117b389a7069c4e2ed44ecd43dc8d.ctex"]
 
 [params]
 
